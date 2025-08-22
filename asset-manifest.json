@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/GUNDABADRINADH/ToDo-App-React.git/static/css/main.e6c13ad2.css",
+    "main.js": "/GUNDABADRINADH/ToDo-App-React.git/static/js/main.912267f1.js",
+    "static/js/453.de54d457.chunk.js": "/GUNDABADRINADH/ToDo-App-React.git/static/js/453.de54d457.chunk.js",
+    "index.html": "/GUNDABADRINADH/ToDo-App-React.git/index.html",
+    "main.e6c13ad2.css.map": "/GUNDABADRINADH/ToDo-App-React.git/static/css/main.e6c13ad2.css.map",
+    "main.912267f1.js.map": "/GUNDABADRINADH/ToDo-App-React.git/static/js/main.912267f1.js.map",
+    "453.de54d457.chunk.js.map": "/GUNDABADRINADH/ToDo-App-React.git/static/js/453.de54d457.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.912267f1.js"
+  ]
+}
